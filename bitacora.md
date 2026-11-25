@@ -177,4 +177,19 @@ Para filtrar filas se usa df[condición].
 Cada condición al combinar con & o | va entre paréntesis.
 & exige que se cumplan las 2 condiciones, | con que se cumpla 1 basta.
 Al filtrar, los índices originales se mantienen (0, 3, 5...), no se renumeran.
+## HORA 17 - Operaciones avanzadas con Pandas - Semana 3
+Fecha: 25 de noviembre de 2026
+Dataset: datasets/finanzas_mensuales.csv
+Notebook: notebooks/03_pandas_finanzas.ipynb
+Objetivos: Consolidar filtros con condiciones múltiples, practicar AND (&) y OR (|), aplicar isin(), aprender between(), combinar filtros con selección de columnas.
+Ejercicios realizados:
+- AND: df[(df["ahorro"] < 600) & (df["mes"] == "Enero")] -> vacío porque Enero tiene ahorro 800. Luego df con ahorro >= 800 y Enero -> 1 fila Enero 800.
+- isin(): df[df["mes"].isin(["Enero", "Febrero", "Marzo"])] -> 3 filas.
+- between(): df[df["ahorro"].between(700, 900)] -> 8 filas, fuera Mayo y Julio con 500.
+- Filtro + columnas: between + [["mes", "ahorro"]] -> 8 filas, 2 columnas.
+- Análisis final: df[df["ahorro"] == 900] [["mes", "ingresos", "gastos"]] -> Abril, Junio, Septiembre, Octubre.
+Aprendizajes:
+1. En & las dos condiciones deben cumplirse para el resultado.
+2. isin() te ayuda a economizar código usando | o &.
+3. Usando between obtengo rangos de resultados para una columna, y usando filtro + columnas quito las columnas con data innecesaria de mostrar.
 
