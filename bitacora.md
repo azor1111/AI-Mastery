@@ -198,4 +198,7 @@ Aprendizajes:
 - Mayor ahorro 900: Abril, Junio, Septiembre, Octubre. Menor 500: Mayo, Julio
 - Revision IA: Acepte corregir idxmax() porque solo devolvia el primer maximo. Rechace dejar un solo mes como maximo porque ocultaba 3 meses iguales.
 - 3 aprendizajes: 1) describe() resume en una tabla, 2) filtrar con df[df["ahorro"] > 700], 3) ordenar con sort_values(ascending=False)
+## HORA 19 - 27/11/2026 - Sesión 1: Visualización y analizador financiero - Matplotlib: línea, barras, histograma. Aprendí a girar etiquetas, usar figsize y verificar el gráfico con el dato.
+
+
 
