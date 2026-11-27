@@ -192,4 +192,10 @@ Aprendizajes:
 1. En & las dos condiciones deben cumplirse para el resultado.
 2. isin() te ayuda a economizar código usando | o &.
 3. Usando between obtengo rangos de resultados para una columna, y usando filtro + columnas quito las columnas con data innecesaria de mostrar.
+## HORA 18 - 26/11/2026 - Financial Data Analyzer v1
+- Entregable: notebooks/entregable_hora18.py
+- Datos: 10 meses, 0 nulos, ahorro medio 760
+- Mayor ahorro 900: Abril, Junio, Septiembre, Octubre. Menor 500: Mayo, Julio
+- Revision IA: Acepte corregir idxmax() porque solo devolvia el primer maximo. Rechace dejar un solo mes como maximo porque ocultaba 3 meses iguales.
+- 3 aprendizajes: 1) describe() resume en una tabla, 2) filtrar con df[df["ahorro"] > 700], 3) ordenar con sort_values(ascending=False)
 
