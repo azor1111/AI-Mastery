@@ -199,6 +199,12 @@ Aprendizajes:
 - Revision IA: Acepte corregir idxmax() porque solo devolvia el primer maximo. Rechace dejar un solo mes como maximo porque ocultaba 3 meses iguales.
 - 3 aprendizajes: 1) describe() resume en una tabla, 2) filtrar con df[df["ahorro"] > 700], 3) ordenar con sort_values(ascending=False)
 ## HORA 19 - 27/11/2026 - Sesión 1: Visualización y analizador financiero - Matplotlib: línea, barras, histograma. Aprendí a girar etiquetas, usar figsize y verificar el gráfico con el dato.
-
+HORA 20 - Ejemplo guiado de visualizacion y analizador financiero
+Cree la carpeta datasets y el archivo datasets/finanzas_mensuales.csv con 6 meses de ingresos y gastos.
+Calcule la columna ahorro = ingresos - gastos con Pandas.
+Lei el CSV con pd.read_csv y verifique la tabla.
+Cree grafico de lineas de ingresos vs gastos con plt.plot y grafico de barras de ahorro con plt.bar.
+Resultado: ingresos siempre por encima de gastos, ahorro de 700 en enero y febrero, y 800 de marzo a junio.
+Aprendizajes: 1) En Jupyter no se usa Test-Path, se usa os.path.exists. 2) Pandas permite crear, calcular y guardar datos en CSV. 3) Matplotlib permite comparar con lineas y mostrar el resultado final con barras.
 
 
