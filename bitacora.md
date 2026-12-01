@@ -206,5 +206,5 @@ Lei el CSV con pd.read_csv y verifique la tabla.
 Cree grafico de lineas de ingresos vs gastos con plt.plot y grafico de barras de ahorro con plt.bar.
 Resultado: ingresos siempre por encima de gastos, ahorro de 700 en enero y febrero, y 800 de marzo a junio.
 Aprendizajes: 1) En Jupyter no se usa Test-Path, se usa os.path.exists. 2) Pandas permite crear, calcular y guardar datos en CSV. 3) Matplotlib permite comparar con lineas y mostrar el resultado final con barras.
-
+Hora 21: practica independiente de visualizacion financiera - carga de CSV con Pandas, calculo de totales y promedio, mes con mayor ahorro, grafico de lineas ingresos vs gastos, grafico de barras de ahorro y 3 conclusiones propias.
 
