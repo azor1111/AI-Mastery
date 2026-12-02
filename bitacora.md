@@ -207,4 +207,23 @@ Cree grafico de lineas de ingresos vs gastos con plt.plot y grafico de barras de
 Resultado: ingresos siempre por encima de gastos, ahorro de 700 en enero y febrero, y 800 de marzo a junio.
 Aprendizajes: 1) En Jupyter no se usa Test-Path, se usa os.path.exists. 2) Pandas permite crear, calcular y guardar datos en CSV. 3) Matplotlib permite comparar con lineas y mostrar el resultado final con barras.
 Hora 21: practica independiente de visualizacion financiera - carga de CSV con Pandas, calculo de totales y promedio, mes con mayor ahorro, grafico de lineas ingresos vs gastos, grafico de barras de ahorro y 3 conclusiones propias.
+HORA 22 - Sesión 4: Aplicar visualización y analizador financiero a un pequeño problema o conjunto de datos
+Archivo: notebooks/04_analizador_aplicado.ipynb
 
+Se creó un pequeño conjunto de datos de Enero a Junio con Ingresos y Gastos, y se calculó Ahorro = Ingresos - Gastos.
+
+Tabla: Enero 700, Febrero 800, Marzo 750, Abril 800, Mayo 800, Junio 800 de ahorro.
+
+Analizador: mayor ahorro Febrero - 800 según código, menor ahorro Enero - 700, promedio de ahorro 775.0, promedio de ingresos 3550.0, promedio de gastos 2775.0.
+
+Visualización: gráfico de líneas Ingresos vs Gastos y gráfico de barras de Ahorro por mes.
+
+Conclusión 1: Mayor ahorro en Febrero, Abril, Mayo y Junio según gráfico, pero según el código sólo Febrero aparece con 800 porque idxmax devuelve el primer máximo. Menor ahorro en Enero con 700.
+
+Conclusión 2: Ingresos y gastos tienen un desarrollo paralelo simétrico. Ingresos suben con pequeña baja en Marzo, gastos siguen el mismo movimiento con montos menores.
+
+Conclusión 3: Ahorro estable entre 700 y 800. Sólo Enero y Marzo mostraron caída, la mayor parte de los meses están por encima.
+
+Aprendizaje clave: idxmax devuelve el primer máximo cuando hay empates, por eso el gráfico es necesario para ver los cuatro meses con 800.
+
+Estado: HORA 22 completada.
