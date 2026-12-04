@@ -228,3 +228,4 @@ Aprendizaje clave: idxmax devuelve el primer máximo cuando hay empates, por eso
 
 Estado: HORA 22 completada.
 Hora 23: modularizacion y mejora del analizador financiero - funciones cargar_datos, calcular_totales, obtener_mejores_meses, obtener_peores_meses y mostrar_resultados. Se corrigio para que Mejor mes devuelva todos los meses con ahorro maximo y Peor mes todos con ahorro minimo. Resultados: ingresos 22100, gastos 17500, ahorro 4600. Mejor: Marzo, Abril, Mayo, Junio. Peor: Enero, Febrero.
+Hora 24: Integración de modularización y visualización con Matplotlib - funciones cargar_datos, calcular_totales, obtener_mejores_meses, obtener_peores_meses, visualizar_ahorro, visualizar_finanzas y mostrar_resultados - gráfico de barras de ahorro y líneas de ingresos vs gastos vs ahorro - totales: ingresos 22100, gastos 17500, ahorro 4600 - dificultad: sangría dentro de funciones y editor trabado con Jupyter, se trabajó con archivo .py
