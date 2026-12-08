@@ -242,3 +242,13 @@ Nota 4. Funciones y responsabilidades. Cargar datos: lee el csv. Calcular totale
 Nota 5. Percibí que eran necesarios estos distintos archivos para sostener los avances que se iban obteniendo en el desarrollo del programa, el analizador financiero. Por ejemplo, modularizar los gráficos en la Hora 24 significó un avance en la complejidad del desarrollo de la completitud del programa. Además, al separar en funciones, una función como calcular totales o cargar datos se puede reutilizar en otro programa sin copiar todo el código.
 
 Nota 6. La bitácora marca el rumbo de las actividades desarrolladas en el desarrollo de nuestro programa, en este caso un analizador financiero, y es un marcador de pautas seguro, establecido en la nube y/o los repositorios donde sean necesarios. Los notebooks señalan más sectorialmente cómo los distintos avances parciales del desarrollo van emergiendo. Y los entregables entonces significan ya los códigos finalmente establecidos para los fines del desarrollo de nuestro programa.
+HORA 26 / 624 - Sesión 2 - Diseño de programas
+Fecha: 2026-12-08
+Tema: Continuar el diseño de programas. Analizador de gastos personales.
+Problema: Identificar los principales ítems de gastos, cuánto suma cada ítem y cuánto suman en total.
+Entradas: Nombre del ítem, precio por unidad, cantidad comprada por ítem por mes, totales por ítem en el total de meses.
+Procesamiento: Sumar cantidad por ítem por mes. Multiplicar precio por cantidad para sacar gasto por ítem. Sumar gasto por mes durante todo el año.
+Salidas: Nombres de ítems, gasto de cada ítem por mes, suma total por mes durante al menos un año. Enfoque cuantitativo, para pasar luego al cualitativo.
+Módulos: 1. Registrar datos. 2. Calcular gasto por ítem. 3. Sumar por mes y total del año. 4. Mostrar tabla de 12 filas más fila final de total.
+Dificultad: Me costó más el razonamiento que condujo a establecer los cuatro módulos generales.
+Conclusiones: 1. Siempre tiendo a distinguir análisis cuantitativo de cualitativo. 2. Es mejor diseñar el marco lógico, analítico cuantitativo y cualitativo antes que la programación inmediata.
