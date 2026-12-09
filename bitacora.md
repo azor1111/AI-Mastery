@@ -252,3 +252,38 @@ Salidas: Nombres de ítems, gasto de cada ítem por mes, suma total por mes dura
 Módulos: 1. Registrar datos. 2. Calcular gasto por ítem. 3. Sumar por mes y total del año. 4. Mostrar tabla de 12 filas más fila final de total.
 Dificultad: Me costó más el razonamiento que condujo a establecer los cuatro módulos generales.
 Conclusiones: 1. Siempre tiendo a distinguir análisis cuantitativo de cualitativo. 2. Es mejor diseñar el marco lógico, analítico cuantitativo y cualitativo antes que la programación inmediata.
+## HORA 27 / 624 - Sesión 3 - Descomposición funcional y planificación lógica
+
+Fecha: 2026-12-08
+Tema: Descomposición funcional, entradas, procesos, salidas y pseudocódigo. Continuación del diseño del analizador de gastos personales.
+
+Conceptos estudiados:
+1. Descomposición funcional: dividir un programa en operaciones o funciones independientes.
+2. IPO (Input - Process - Output): identificar entradas, procesos y salidas.
+3. Secuencia lógica: establecer el orden en que deben ejecutarse las operaciones.
+4. Pseudocódigo: describir el funcionamiento de un programa mediante instrucciones sencillas, sin utilizar todavía Python.
+5. Variable acumuladora: variable que almacena y actualiza progresivamente un resultado numérico.
+6. Inicialización: establecer el valor inicial de una variable. El acumulador de gastos comienza en cero.
+
+Ejercicios realizados:
+
+1. Identifiqué las entradas para calcular el gasto de una compra: producto, precio unitario y cantidad.
+2. Establecí el proceso: multiplicar precio unitario por cantidad para obtener el gasto individual.
+3. Diferencié el gasto individual del gasto acumulado.
+4. Elaboré la secuencia lógica: registrar datos, realizar operaciones parciales, calcular resultados totales y mostrar resultados.
+5. Elaboré pseudocódigo para describir el funcionamiento general del analizador de gastos personales.
+6. Practiqué el uso de un acumulador con tres productos: arroz (36 Bs.), leche (40 Bs.) y pan (20 Bs.). Gasto acumulado: 96 Bs.
+7. Comprendí que el acumulador comienza en cero y aumenta progresivamente con cada gasto individual.
+
+Mis 3 aprendizajes:
+1. Aprendí a descomponer el funcionamiento de un programa en operaciones ordenadas y diferenciadas.
+2. Aprendí a distinguir entre el cálculo individual de cada compra y la suma acumulada de todas las compras.
+3. Aprendí el concepto de acumulador y la importancia de inicializarlo en cero.
+
+Dificultad:
+Al principio me costó comprender el concepto de acumulador, especialmente por qué debe comenzar en cero. Lo comprendí mediante un ejemplo de suma progresiva.
+
+Resultado:
+Se elaboró el pseudocódigo general del analizador de gastos personales, desde el registro de compras hasta la presentación de resultados.
+
+Estado: HORA 27 COMPLETADA.
